@@ -2,9 +2,9 @@
 {
     internal class Program
     {
-        
+
         #region main class
-            static void Main(string[] args)
+        static void Main(string[] args)
         {
             //Book book = new Book();
             //Console.WriteLine(book.password);
@@ -16,13 +16,19 @@
             //book4 book4 = new book4();
             //book4.genre = Genre.Science;
             //Console.WriteLine(book4.genre);
-            Console.WriteLine((int)Genre.Science);
-            Console.WriteLine((int)Genre.NonFiction);
-            Console.WriteLine((int)Genre.Fiction);
+            //Console.WriteLine((int)Genre.Science);
+            //Console.WriteLine((int)Genre.NonFiction);
+            //Console.WriteLine((int)Genre.Fiction);
+            int genreNumber = 1;
+
+            Genre genre = (Genre)genreNumber;
+
+            Console.WriteLine(genre);
         }
+
         #endregion
 
-        #region enum
+            #region enum
         public enum Genre : int
         {
             Science,
@@ -77,10 +83,15 @@
         #region question 5
         //    Using the Genre enum above, print the underlying int value of
         //Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
-        
-  #endregion
 
-        
+        #endregion
+
+        #region question 6
+        //Given int genreNumber = 1;, cast it into a Genre value and print the result
+
+        #endregion
+
+
     }
 }
 
