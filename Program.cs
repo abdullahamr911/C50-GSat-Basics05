@@ -13,9 +13,12 @@
             //Book3 book3 = new Book3();
             //book3.Title = "java";
             //Console.WriteLine(book3.Title);
-            book4 book4 = new book4();
-            book4.genre = Genre.Science;
-            Console.WriteLine(book4.genre);
+            //book4 book4 = new book4();
+            //book4.genre = Genre.Science;
+            //Console.WriteLine(book4.genre);
+            Console.WriteLine((int)Genre.Science);
+            Console.WriteLine((int)Genre.NonFiction);
+            Console.WriteLine((int)Genre.Fiction);
         }
         #endregion
 
@@ -60,15 +63,24 @@
 
         #endregion
 
+        #region question 4
+
         //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
         //assign it Genre.Science, and print it.
-        #region question 4
         class book4
         {
             public Genre genre;
         }
-    
+
         #endregion
+
+        #region question 5
+        //    Using the Genre enum above, print the underlying int value of
+        //Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
+        
+  #endregion
+
+        
     }
 }
 
