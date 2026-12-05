@@ -1,4 +1,6 @@
-﻿namespace C50_GSat_Basics05
+﻿using System.Drawing;
+
+namespace C50_GSat_Basics05
 {
     internal class Program
     {
@@ -19,11 +21,13 @@
             //Console.WriteLine((int)Genre.Science);
             //Console.WriteLine((int)Genre.NonFiction);
             //Console.WriteLine((int)Genre.Fiction);
-            int genreNumber = 1;
+            //int genreNumber = 1;
+            //Genre genre = (Genre)genreNumber;
+            //Console.WriteLine(genre);
+            Genre genre = Genre.Fiction;
+            string result = genre.ToString();
+            Console.WriteLine(result);
 
-            Genre genre = (Genre)genreNumber;
-
-            Console.WriteLine(genre);
         }
 
         #endregion
@@ -88,6 +92,11 @@
 
         #region question 6
         //Given int genreNumber = 1;, cast it into a Genre value and print the result
+
+        #endregion
+
+        #region question 7
+        //Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it
 
         #endregion
 
