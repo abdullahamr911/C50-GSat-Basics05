@@ -6,8 +6,10 @@
         #region main class
             static void Main(string[] args)
         {
-            Book book = new Book();
-            Console.WriteLine(book.password);
+            //Book book = new Book();
+            //Console.WriteLine(book.password);
+            Book2 book2 = new Book2();
+            Console.WriteLine(book2.copiesInStock);
         }
         #endregion
 
@@ -21,6 +23,18 @@
         //error
         //passowrd is private and unaccessible outside it's class
         #endregion
+
+        #region question 2
+        //Add an internal int copiesInStock = 5; field to Book.Print it from Main.Does it compile?
+        //Why?
+        class Book2
+        {
+            internal int copiesInStock = 5;
+
+        }
+        //compiles
+        //because internal is accessible
+        #endregion
     }
-    }
+}
 
