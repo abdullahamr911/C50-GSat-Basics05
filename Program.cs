@@ -8,8 +8,12 @@
         {
             //Book book = new Book();
             //Console.WriteLine(book.password);
-            Book2 book2 = new Book2();
-            Console.WriteLine(book2.copiesInStock);
+            //Book2 book2 = new Book2();
+            //Console.WriteLine(book2.copiesInStock);
+            Book3 book3 = new Book3();
+            book3.Title = "java";
+            Console.WriteLine(book3.Title);
+
         }
         #endregion
 
@@ -34,6 +38,15 @@
         }
         //compiles
         //because internal is accessible
+        #endregion
+
+        #region question 3
+        //Add a public string Title; field to Book.Set it and print it from Main.
+        class Book3
+        {
+            public string Title;
+        }
+
         #endregion
     }
 }
