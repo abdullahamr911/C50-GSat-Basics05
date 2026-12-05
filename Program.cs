@@ -10,10 +10,21 @@
             //Console.WriteLine(book.password);
             //Book2 book2 = new Book2();
             //Console.WriteLine(book2.copiesInStock);
-            Book3 book3 = new Book3();
-            book3.Title = "java";
-            Console.WriteLine(book3.Title);
+            //Book3 book3 = new Book3();
+            //book3.Title = "java";
+            //Console.WriteLine(book3.Title);
+            book4 book4 = new book4();
+            book4.genre = Genre.Science;
+            Console.WriteLine(book4.genre);
+        }
+        #endregion
 
+        #region enum
+        public enum Genre : int
+        {
+            Science,
+            NonFiction,
+            Fiction,
         }
         #endregion
 
@@ -47,6 +58,16 @@
             public string Title;
         }
 
+        #endregion
+
+        //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+        //assign it Genre.Science, and print it.
+        #region question 4
+        class book4
+        {
+            public Genre genre;
+        }
+    
         #endregion
     }
 }
